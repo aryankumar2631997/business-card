@@ -1,0 +1,23 @@
+.main {
+    width: 500px;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: auto;
+    margin-bottom: auto;
+    border-bottom: 5px solid grey;
+    background-color: rgb(186, 196, 193);
+}
+
+.profile-image {
+    width: 150px;
+    border-radius: 5px ;
+}
+.details{
+    font-family: georgia;
+    margin-left: 20px;
+    text-align: center;
+}
